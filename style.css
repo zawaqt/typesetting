@@ -1,0 +1,164 @@
+/* Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;700&display=swap');
+
+/* CSS Variables */
+:root {
+  --primary-color: #a66;
+  --text-color: #333;
+  --link-color: #a66;
+  --link-hover-color: #8a4d4d;
+  --link-active-color: #6a3636;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  min-width: 1000px;
+  max-width: 1400px;
+  font-family: 'Merriweather', serif;
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  word-spacing: 1px;
+  color: var(--text-color);
+}
+
+/* Layout */
+
+section {
+  float: left;
+  width: 50%;
+}
+
+aside {
+  float: left;
+  width: 30%;
+}
+
+nav {
+  float: left;
+  width: 20%;
+}
+
+footer {
+  clear: both;
+}
+
+header, section, aside, nav, footer {
+  padding: 20px;
+}
+
+/* header and footer */
+
+header, footer {
+  border-top: 5px solid var(--primary-color);
+  border-bottom: 5px solid var(--primary-color);
+}
+
+/* WRITE YOUR styling/typesetting CSS code BELOW HERE */
+
+/* Typography */
+h1, h2 {
+  font-family: 'Open Sans', sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 3.6rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+h2 {
+  font-size: 2rem;
+  margin: 1.5rem 0 1rem;
+}
+
+p {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin: 1rem 0;
+}
+
+/* First paragraph after each heading in section with text indent */
+section h2 + p {
+  text-indent: 1.25rem;
+}
+
+/* Links */
+a {
+  color: var(--link-color);
+  text-decoration: underline;
+  outline: none;
+}
+
+a:visited {
+  color: var(--link-color);
+}
+
+a:hover, a:focus {
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+a:active {
+  color: var(--link-active-color);
+}
+
+/* External links icon */
+a[href^="http"] {
+  background: url('external-link-52.png') no-repeat right center;
+  background-size: 1rem 1rem;
+  padding-right: 1.2rem;
+}
+
+/* Lists */
+ul, ol {
+  font-size: 1.6rem;
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+li {
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* Custom bullet for unordered lists */
+ul li {
+  list-style-type: square;
+}
+
+/* Navigation menu styling */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin-bottom: 1rem;
+}
+
+nav a {
+  display: block;
+  padding: 1rem;
+  text-align: center;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  transition: background-color 0.3s;
+}
+
+nav a:hover, nav a:focus {
+  background-color: #e9e9e9;
+}
+
+nav a:active {
+  background-color: #ddd;
+}
